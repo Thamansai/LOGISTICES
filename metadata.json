@@ -1,0 +1,6 @@
+{
+  "name": "Coca-Cola Distribution Hub",
+  "description": "Enterprise logistics, inventory, and sales management system for beverage distribution operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
